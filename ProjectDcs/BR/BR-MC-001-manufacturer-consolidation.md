@@ -55,3 +55,8 @@ Without consolidation:
 | `stock_turnover_data` | Receives | Turnover metrics |
 | `po_tracking_data` | Receives | Lead time data |
 | `consolidation_suggested` | Broadcasts | Recommendations |
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ManufacturerConsolidation/ProjectDcs/UC/UC-MC-001-consolidate-orders.md`
+**Tests:** UAT-MC-001, UT-MC-001-001-001, UT-MC-001-001-002

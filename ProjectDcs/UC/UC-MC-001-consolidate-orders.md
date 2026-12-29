@@ -1,5 +1,7 @@
 # UC-MC-001: Consolidate Orders to Meet MOQ
 
+@BABOK Related: UC-MC-001, BR-MC-001, FR-MC-001-001, FR-MC-001-002
+
 ## Version
 1.0.0
 
@@ -49,3 +51,10 @@ SuggestedPO approved or nightly cron
 
 ### Related FR
 FR-MC-001-001
+
+## Relationships
+
+**Parent:** `ksf_FA_ManufacturerConsolidation/ProjectDcs/BR/BR-MC-001-manufacturer-consolidation.md`
+**Children:** _none_
+**Requirements covered:** BR-MC-001, FR-MC-001-001, FR-MC-001-002
+**Tests:** UAT-MC-001, UT-MC-001-001-001, UT-MC-001-001-002

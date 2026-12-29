@@ -1,5 +1,7 @@
 # UT-MC-001-001-001: MoqRuleDTO Apply To Qty
 
+@BABOK Related: UT-MC-001-001-001, UC-MC-001, BR-MC-001, FR-MC-001-001
+
 ## Version
 1.0.0
 
@@ -36,3 +38,9 @@ suggested_qty = 25.0
 
 ### Related FR
 FR-MC-001-001
+
+## Relationships
+
+**Parent:** `ksf_FA_ManufacturerConsolidation/ProjectDcs/UC/UC-MC-001-consolidate-orders.md`
+**Requirements covered:** BR-MC-001, FR-MC-001-001
+**Tests:** _none_

@@ -45,3 +45,8 @@ Group multiple suggested orders to meet MOQ and generate recommendations.
 - [ ] Cost of extra inventory calculated
 - [ ] ROI impact assessed
 - [ ] Recommendations broadcast via hook
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ManufacturerConsolidation/ProjectDcs/UC/UC-MC-001-consolidate-orders.md`
+**Tests:** UAT-MC-001, UT-MC-001-001-002

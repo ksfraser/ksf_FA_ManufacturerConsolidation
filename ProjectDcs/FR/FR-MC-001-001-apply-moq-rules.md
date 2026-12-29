@@ -49,3 +49,8 @@ else:
 - [ ] Order multiples respected
 - [ ] Additional cost calculated correctly
 - [ ] Inactive rules ignored
+
+## Relationships
+
+**Use Cases:** `ksf_FA_ManufacturerConsolidation/ProjectDcs/UC/UC-MC-001-consolidate-orders.md`
+**Tests:** UAT-MC-001, UT-MC-001-001-001
